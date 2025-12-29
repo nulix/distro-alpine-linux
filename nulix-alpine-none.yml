@@ -1,0 +1,6 @@
+include:
+  - alpine-linux.yml
+  - ostree.yml
+  - upd8.yml
+  - version.yml
+  - virt-tech-none.yml
